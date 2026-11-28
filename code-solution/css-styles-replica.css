@@ -1,0 +1,54 @@
+      .position-one {
+        border-radius: 10px;
+        width: 200px;
+        margin-left: 100px;
+      }
+
+      .position-two {
+        width: 200px;
+        height: 200px;
+        margin-left: 10px;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .position-three {
+        width: 200px;
+        height: 200px;
+        margin-left: 10px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 100px;
+      }
+
+      .tweet-replica {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        object-position: center;
+        margin-left: 100px;
+        border-radius: 200px;
+        vertical-align: middle;
+      }
+
+      .tweet-text {
+        font-size: 20px;
+        vertical-align: middle;
+        width: 300px;
+        height: 60px;
+        border: none;
+      }
+
+      .tweet-button {
+        background-color: rgb(70, 174, 223);
+        color: white;
+        border: solid;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        font-size: 15px;
+        font-weight: bold;
+        border-radius: 20px;
+        vertical-align: middle;
+      }
