@@ -1,0 +1,9 @@
+.pragraph-inline {
+  width: 300px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.input1, .input2 {
+  vertical-align: middle;
+}
