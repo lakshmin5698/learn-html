@@ -7,3 +7,37 @@
 .input1, .input2 {
   vertical-align: middle;
 }
+
+.email {
+  display: block;
+  padding: 6px;
+  margin: 5px;
+  width: 180px;
+  border-radius: 5px;
+  border: solid;
+  border-width: 1px;
+  border-color: gray;
+}
+
+.submit_button {
+  width: 195px;
+  background-color: rgb(62, 137, 223);
+  border: none;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 8px;
+  color: white;
+  font-weight: bold;
+}
+
+.first_name, .last_name {
+  padding: 8px;
+  margin: 5px;
+  width: 78px;
+  padding: 5px;
+  border-radius: 5px;
+  border: solid;
+  border-width: 1px;
+  border-color: gray;
+  margin: 5px;
+}
