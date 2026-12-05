@@ -41,3 +41,36 @@
   border-radius: 20px;
   vertical-align: middle;
 }
+
+.box-container {
+  /* margin-left: 20px;
+  margin-top: 20px; */
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.line-1, .line-2 {
+  font-family: Arial;
+  margin-left: 5px;
+  line-height: 5px;
+}
+
+.line-1 {
+  font-size: 14px;
+}
+
+.line-2 {
+  color: gray;
+  font-size: 12px;
+}
+
+.div-parent {
+  border: none;
+  border-width: 1px;
+  box-shadow: 0 0 8px 4px rgba(226, 221, 221, 0.4);
+  display: inline-block;
+  margin-left: 10px;
+  vertical-align: top;
+}
