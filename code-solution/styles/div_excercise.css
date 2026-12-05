@@ -1,0 +1,49 @@
+.div_square {
+  background-color: red;
+  width: 100px;
+  height: 100px;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.div_circle {
+  background-color: green;
+  border-radius: 100px;
+  width: 100px;
+  height: 100px;
+  display: inline-block;
+}
+
+.div_service {
+  font-weight: 15px;
+  font-family: Arial;
+  width: 250px;
+  height: 85px;
+  border: solid gray;
+  padding-top: 5px;
+  padding-left: 10px;
+  border-width: 1px;
+  margin-top: 15px;
+}
+
+
+.div_youtube {
+  /* font-weight: 15px;
+  font-family: sans-serif; */
+  width: 380px;
+  height: 120px;
+  background-color: black;
+  color: white;
+  font-family: Arial;
+  /* border: solid gray; */
+  padding-top: 5px;
+  padding-left: 10px;
+  border-width: 1px;
+  margin-top: 15px;
+}
+
+.line2 {
+  color: gray;
+  font-size: 16px;
+  font-weight: 500;
+}
