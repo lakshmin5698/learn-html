@@ -1,0 +1,43 @@
+.div-container {
+  margin-top: 10px;
+  margin-left: 1px;
+  border: none;
+  box-shadow: 0 0 4px 2px rgba(0, 0, 0, 0.18);
+  border-width: 1px;
+  display: inline-block;
+  padding: 12px;
+  border-radius: 5px;
+}
+
+.tweet-replica {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  object-position: center;
+  margin-left: 10px;
+  border-radius: 200px;
+  vertical-align: middle;
+}
+
+.tweet-text {
+  font-size: 16px;
+  font-family: Arial;
+  vertical-align: middle;
+  width: 300px;
+  height: 60px;
+  border: none;
+}
+
+.tweet-button {
+  background-color: rgb(70, 174, 223);
+  color: white;
+  border: solid;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 20px;
+  vertical-align: middle;
+}
