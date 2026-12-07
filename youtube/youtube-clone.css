@@ -1,0 +1,44 @@
+      p {
+        font-family: Roboto, Arial;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      .youtube-home-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 20px;
+        row-gap: 20px;
+      }
+
+      .video_title {
+        margin: 0;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 12px;
+      }
+
+      .thumbnail {
+        width: 100%;
+      }
+
+      .video_author,
+      .video_stats {
+        font-size: 12px;
+        color: rgb(96, 96, 96);
+      }
+
+      .video_author {
+        margin-bottom: 4px;
+      }
+
+      .profile_picture {
+        width: 40px;
+        border-radius: 50px;
+        margin-top: 10px;
+      }
+
+      .channel_picture {
+        width: 50px;
+      }
