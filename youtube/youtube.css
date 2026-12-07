@@ -21,6 +21,11 @@ p {
   margin-bottom: 4px;
 }
 
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
 .video-preview {
   /* width: 300px; */
   display: inline-block;
@@ -30,8 +35,6 @@ p {
 
 .channel_picture {
   width: 50px;
-  display: inline-block;
-  vertical-align: top;
 }
 
 .video_info {
