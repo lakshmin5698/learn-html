@@ -4,6 +4,11 @@
         margin-bottom: 0;
       }
 
+
+      body {
+        margin: 0;
+      }
+
       .youtube-home-grid {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
@@ -51,23 +56,97 @@
       }
 
       .left-section {
-        background-color: lightblue;
         width: 150px;
+        display: flex;
+        align-items: center;
       }
 
       .middle-section {
         flex: 1;
-        background-color: lightpink;
         margin-left: 70px;
         margin-right: 35px;
         max-width: 500px;
+        display: flex;
+        align-items: center;
+      }
+
+      .search-bar {
+        flex: 1;
+        height: 35px;
+        padding-left: 12px;
+        width: 0;
+        font-size: 16px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: rgb(204, 198, 198);
+        border-radius: 2px;
+        box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05)
+      }
+
+      .search-bar::placeholder {
+        font-family: Roboto, Arial;
+        font-size: 14px;
+      }
+
+      .search-image {
+        width: 66px;
+        height: 39px;
+        background-color: rgb(243, 243, 243);
+        border-style: solid;
+        border-color: rgb(204, 198, 198);
+        border-width: 1px;
+        margin-left: -1px;
+      }
+
+      .search-icon {
+        height: 24px;
+      }
+
+      .voice-search {
+        height: 39px;
+        width: 40px;
+        margin-left: 10px;
+        background-color: rgb(243, 243, 243);
+        border-radius: 25px;
+        border: none;
+      }
+
+      .voice-icon {
+        height: 24px;
+      }
+
+      .hamburger-menu {
+        height: 24px;
+        margin-left: 24px;
+        margin-right: 20px;
+      }
+
+      .youtube-logo {
+        height: 20px
       }
 
       .right-section {
-        width: 200px;
-        background-color: lightblue;
+        width: 180px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-right: 20px;
+        flex-shrink: 0;
       }
 
-      body {
-        margin: 0;
+      .upload-icon {
+        height: 24px;
+      }
+
+      .apps-icon {
+        height: 24px;
+      }
+
+      .notification-icon {
+        height: 24px;
+      }
+
+      .user-icon {
+        height: 34px;
+        border-radius: 16px;
       }
