@@ -56,7 +56,7 @@
         flex-direction: row;
         justify-content: space-between;
         position: fixed;
-        z-index: 1000;
+        z-index: 100;
         top: 0;
         left: 0;
         right: 0;
@@ -207,4 +207,29 @@
         width: 72px;
         left: 0;
         bottom: 0;
+        z-index: 200;
+      }
+
+      .sidebar-item:hover {
+        background-color: rgb(233, 230, 230);
+      }
+
+      .sidebar-item {
+        background-color: white;
+        height: 74px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        cursor: pointer;
+      }
+
+      .sidebar-item img {
+        height: 24px;
+        margin-bottom: 6px;
+      }
+
+      .sidebar-item div {
+        font-style: Roboto, Arial;
+        font-size: 10px
       }
