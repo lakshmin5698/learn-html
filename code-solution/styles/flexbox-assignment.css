@@ -1,0 +1,98 @@
+.container-1 {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  border: solid rgb(146, 145, 145, 0.4) 1px;
+  border-radius: 5px;
+}
+
+.home {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.notification {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.message {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+button {
+  background-color: rgb(70, 174, 223);
+  color: white;
+  font-weight: bold;
+  border: none;
+  font-size: 12px;
+  border-radius: 12px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 12px;
+  padding-left: 12px
+}
+
+body {
+  font-family: Arial;
+}
+
+.container-2 {
+  border: solid gray 1px;
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.profile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 5px;
+}
+
+p {
+  line-height: 6px;
+}
+
+.details {
+  flex: 1;
+  padding-left: 10px;
+}
+
+.cat {
+  width: 60px;
+  height: 60px;
+  border-radius: 100px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.follow {
+  background-color: rgb(70, 174, 223);
+  color: white;
+  font-size: 15px;
+  padding-right: 15px;
+  padding-left: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+}
