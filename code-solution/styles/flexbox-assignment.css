@@ -96,3 +96,44 @@ p {
   padding-bottom: 10px;
   border-radius: 5px;
 }
+
+.container-3 {
+  margin-top: 20px;
+  height: 60px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: rgb(207, 85, 231);
+}
+
+.home-section {
+  width: 200px;
+  margin-left: 20px;
+  font-family: Arial;
+  font-size: 18px;
+  color: white;
+}
+
+.input-section {
+  flex: 1;
+  height: 30px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.download-section {
+  width: 100px;
+  margin-left: 20px;
+  font-family: Arial;
+  font-size: 18px;
+  color: white;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-right: 10px;
+  margin-left: 150px;
+  border: solid white 1px;
+}
