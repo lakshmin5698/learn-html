@@ -18,6 +18,18 @@
         row-gap: 20px;
       }
 
+      @media(max-width: 750px) {
+        .youtube-home-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media(min-width: 1000px) {
+        .youtube-home-grid {
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+      }
+
       .video_title {
         margin: 0;
         font-weight: 500;
